@@ -1,0 +1,49 @@
+body {
+  font-family: Arial, sans-serif;
+  padding: 20px;
+}
+
+h1 {
+  margin-bottom: 10px;
+}
+
+#controls {
+  margin-bottom: 15px;
+}
+
+#message {
+  font-weight: bold;
+  margin-bottom: 15px;
+}
+
+table {
+  border-collapse: collapse;
+}
+
+td {
+  width: 50px;
+  height: 50px;
+  border: 1px solid black;
+  text-align: center;
+  cursor: pointer;
+}
+
+.fixed {
+  cursor: not-allowed;
+}
+
+.state0 {
+  background-color: lightgray;
+}
+
+.state1 {
+  background-color: skyblue;
+}
+
+.state2 {
+  background-color: white;
+}
+
+.error {
+  border: 3px solid red;
+}
